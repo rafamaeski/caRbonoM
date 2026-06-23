@@ -1,5 +1,5 @@
 Package: caRbonoM
-Title: Estimating carbon stocks in mangrove ecosystems using the Kauffman & Donato protocol"
+Title: Estimating carbon stocks in mangrove ecosystems using the Kauffman & Donato protocol
 Version: 1.0.0
 Authors@R: 
     person("Rafaela", "Maeski", "rafeskipaixao@gmail.com", role = c("aut", "cre")),
