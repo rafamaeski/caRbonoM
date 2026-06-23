@@ -1,0 +1,12 @@
+Package: caRbonoM
+Title: Estimating carbon stocks in mangrove ecosystems using the Kauffman & Donato protocol"
+Version: 1.0.0
+Authors@R: 
+    person("Rafaela", "Maeski", "rafeskipaixao@gmail.com", role = c("aut", "cre")),
+    person("Vitor", "Leonardo", "vitorleo.ar@gmail.com", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
